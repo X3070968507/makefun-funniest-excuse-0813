@@ -1,11 +1,12 @@
 """Write one funny excuse for being late to work (max 140 characters)."""
 
-ENTRY = "Sorry I'm late — I got stuck behind a man walking exactly my speed, and overtaking him felt like declaring war."
+ENTRY = "Sorry I'm late — I followed a man who looked like he knew exactly where he was going, and now I know where he works, but not where I do."
 
 
 def self_check(entry):
     assert 1 <= len(entry) <= 140, len(entry)
     assert "\n" not in entry and entry == entry.strip()
+    assert entry.endswith(".") and "  " not in entry
 
 
 def main():
